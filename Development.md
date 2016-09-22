@@ -2,16 +2,15 @@ This is GitHub, so the invitation is always open to those who want to get involv
 
 ## Build Setup
 These libraries can be built using the following tools:
-* Makefiles
 * Code::Blocks IDE
-* Visual Studio 2013
+* Visual Studio 2015
 
-See the README file in the build subdirectory for details.
+See the [README](https://github.com/OverheadTransmissionLineSoftware/Models/blob/master/build/README.md) file in the build subdirectory for details.
 
 ## Documentation
 All of the source code is documented using [Doxygen](http://doxygen.org). HTML pages can be generated to help view the code (classes, structs, functions, header files, etc) rather than traversing each individual source file.
 
-Future efforts will be made to host the code documentation on a website, but for now local web pages can be generated using the doxygen config file in the docs subfolder. After running Doxygen, open the 'index.html' file in your browser and enjoy!
+Future efforts will be made to host the code documentation on a website, but for now local web pages can be generated using the doxygen. See the [README](https://github.com/OverheadTransmissionLineSoftware/Models/blob/master/docs/README.md) in the docs subdirectory for more details.
 
 ## Contributing Code
 * Base from the 'master' branch
