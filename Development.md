@@ -13,9 +13,25 @@ All of the source code is documented using [Doxygen](http://doxygen.org). HTML p
 Future efforts will be made to host the code documentation on a website, but for now local web pages can be generated using the doxygen. See the [README](https://github.com/OverheadTransmissionLineSoftware/Models/blob/master/docs/README.md) in the docs subdirectory for more details.
 
 ## Contributing Code
+### Markup code
 * Base from the 'master' branch
-* Markup and add code following the [Google C++ Style Guidelines](https://google.github.io/styleguide/cppguide.html)
-* Document the code using Doxygen markup (documentation errors will be reported in a Doxygen log file when generating the web pages)
+* Follow the [Google C++ Style Guidelines](https://google.github.io/styleguide/cppguide.html)
 * Use *nix line endings for consistency
-* Submit a pull request! Try to limit to one feature to compartmentalize and keep things easy to understand.
-* Feel free to contact developer(s) with questions or remarks
+* Document the code using Doxygen markup
+
+### Source Documentation
+Run doxygen.
+```
+doxygen docs/doxygen_config
+```
+Correct any errors in the log file: `docs/doxygen.log`
+
+### Unit Tests
+* Build the test executable in the `test` directory.
+* Ensure all tests pass, modifying expected test results if appropriate.
+
+### Pull Request
+Submit a pull request! Limit to one feature at a time.
+
+
+Feel free to contact developer(s) with questions or remarks
