@@ -1,3 +1,1 @@
-Welcome to the Models wiki!
-
-[Development](Development)
+Wiki is under construction.
